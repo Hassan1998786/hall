@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>تسجيل الدخول</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { direction: rtl; text-align:center; font-family:"Tajawal",sans-serif; background:#f5f6fa; padding:30px; }
+    .msg{color:red;font-weight:bold;margin-top:10px;}
+  </style>
+</head>
+<body>
+  <div class="box" id="login-root">
+    <h2>تسجيل الدخول</h2>
+    <form>
+      <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+      <input type="password" name="password" placeholder="كلمة المرور" required>
+      <button type="submit">دخول</button>
+    </form>
+    <div class="msg"></div>
+    <p style="margin-top:15px;">مستخدم جديد؟ <a href="register.html">إنشاء حساب</a></p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
